@@ -27,3 +27,4 @@ Nama panggilan: yusuf
 Peran dalam tim: anggota
 GitHub: yusufsanusi20109-code
 Ingin dipelajari: mengelola server dan GitHub Flow
+Strategi percabangan tim kami adalah GitHub Flow
